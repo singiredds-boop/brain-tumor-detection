@@ -1,0 +1,8 @@
+tensorflow
+opencv-python
+grad-cam
+pydicom
+jupyter
+matplotlib
+numpy
+pandas
